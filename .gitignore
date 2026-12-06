@@ -1,0 +1,17 @@
+# Ignore everything
+*
+
+# Allow directory traversal
+!*/
+
+# Allow only source/header files
+!*.c
+!*.h
+!*.cpp
+!*.hpp
+
+# Keep this file
+!.gitignore
+
+# Exclude macOS metadata
+__MACOSX/
